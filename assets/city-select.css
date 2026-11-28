@@ -1,0 +1,36 @@
+/* City / locality list on checkout and My account, and the line under the shipping options. */
+
+/* The closed list takes the height of a text input; the theme's own input look can be matched
+   by styling "select.coweb-city-select + .select2-container .select2-selection--single". */
+select.coweb-city-select + .select2-container .select2-selection--single {
+    height: 46px;
+    border: 1px solid rgba(32, 7, 7, 0.8);
+    border-radius: 4px;
+}
+
+select.coweb-city-select + .select2-container .select2-selection--single .select2-selection__rendered {
+    height: 44px;
+    padding: 0 8px;
+    padding-inline-end: 28px;
+    line-height: 44px;
+    color: #000;
+    text-align: start;
+}
+
+select.coweb-city-select + .select2-container .select2-selection--single .select2-selection__arrow {
+    height: 44px;
+}
+
+select.coweb-city-select + .select2-container .select2-selection--single .select2-selection__placeholder {
+    color: #757575;
+}
+
+.select2-container--default .select2-results__option {
+    text-align: start;
+}
+
+.coweb-city-shipping-note td {
+    font-size: 0.9em;
+    line-height: 1.5;
+    text-align: start;
+}

@@ -1,0 +1,43 @@
+/* WooCommerce > משלוח לפי עיר */
+.coweb-ccs .nav-tab-wrapper {
+    margin-bottom: 16px;
+}
+
+.coweb-ccs-regions {
+    max-width: 1000px;
+}
+
+.coweb-ccs-regions select {
+    max-width: 100%;
+}
+
+.coweb-ccs-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.coweb-ccs-localities {
+    max-width: 1000px;
+}
+
+.coweb-ccs-localities td,
+.coweb-ccs-localities th {
+    vertical-align: middle;
+}
+
+.coweb-ccs-localities tr.ccs-changed td {
+    background: #fff8e5;
+}
+
+.coweb-ccs-save {
+    position: sticky;
+    top: 32px;
+    z-index: 5;
+    max-width: 1000px;
+    margin: 0;
+    padding: 8px 0;
+    background: #f0f0f1;
+}
